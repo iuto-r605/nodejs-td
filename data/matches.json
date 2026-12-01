@@ -1,0 +1,242 @@
+[
+  {
+    "playerA": "dave",
+    "playerB": "frank",
+    "scoreA": 1,
+    "playedAt": "2026-09-01T18:00:00.000Z"
+  },
+  {
+    "playerA": "eve",
+    "playerB": "dave",
+    "scoreA": 1,
+    "playedAt": "2026-09-02T01:00:00.000Z"
+  },
+  {
+    "playerA": "alice",
+    "playerB": "bob",
+    "scoreA": 1,
+    "playedAt": "2026-09-02T08:00:00.000Z"
+  },
+  {
+    "playerA": "frank",
+    "playerB": "eve",
+    "scoreA": 0,
+    "playedAt": "2026-09-02T15:00:00.000Z"
+  },
+  {
+    "playerA": "carol",
+    "playerB": "bob",
+    "scoreA": 1,
+    "playedAt": "2026-09-02T22:00:00.000Z"
+  },
+  {
+    "playerA": "frank",
+    "playerB": "carol",
+    "scoreA": 0,
+    "playedAt": "2026-09-03T05:00:00.000Z"
+  },
+  {
+    "playerA": "frank",
+    "playerB": "alice",
+    "scoreA": 0,
+    "playedAt": "2026-09-03T12:00:00.000Z"
+  },
+  {
+    "playerA": "frank",
+    "playerB": "eve",
+    "scoreA": 1,
+    "playedAt": "2026-09-03T19:00:00.000Z"
+  },
+  {
+    "playerA": "carol",
+    "playerB": "dave",
+    "scoreA": 0.5,
+    "playedAt": "2026-09-04T02:00:00.000Z"
+  },
+  {
+    "playerA": "bob",
+    "playerB": "dave",
+    "scoreA": 0,
+    "playedAt": "2026-09-04T09:00:00.000Z"
+  },
+  {
+    "playerA": "bob",
+    "playerB": "dave",
+    "scoreA": 0.5,
+    "playedAt": "2026-09-04T16:00:00.000Z"
+  },
+  {
+    "playerA": "dave",
+    "playerB": "eve",
+    "scoreA": 0,
+    "playedAt": "2026-09-04T23:00:00.000Z"
+  },
+  {
+    "playerA": "eve",
+    "playerB": "bob",
+    "scoreA": 0,
+    "playedAt": "2026-09-05T06:00:00.000Z"
+  },
+  {
+    "playerA": "carol",
+    "playerB": "frank",
+    "scoreA": 1,
+    "playedAt": "2026-09-05T13:00:00.000Z"
+  },
+  {
+    "playerA": "frank",
+    "playerB": "bob",
+    "scoreA": 0.5,
+    "playedAt": "2026-09-05T20:00:00.000Z"
+  },
+  {
+    "playerA": "carol",
+    "playerB": "alice",
+    "scoreA": 1,
+    "playedAt": "2026-09-06T03:00:00.000Z"
+  },
+  {
+    "playerA": "frank",
+    "playerB": "bob",
+    "scoreA": 0,
+    "playedAt": "2026-09-06T10:00:00.000Z"
+  },
+  {
+    "playerA": "dave",
+    "playerB": "eve",
+    "scoreA": 1,
+    "playedAt": "2026-09-06T17:00:00.000Z"
+  },
+  {
+    "playerA": "eve",
+    "playerB": "dave",
+    "scoreA": 0,
+    "playedAt": "2026-09-07T00:00:00.000Z"
+  },
+  {
+    "playerA": "alice",
+    "playerB": "bob",
+    "scoreA": 0.5,
+    "playedAt": "2026-09-07T07:00:00.000Z"
+  },
+  {
+    "playerA": "frank",
+    "playerB": "bob",
+    "scoreA": 0,
+    "playedAt": "2026-09-07T14:00:00.000Z"
+  },
+  {
+    "playerA": "bob",
+    "playerB": "carol",
+    "scoreA": 0.5,
+    "playedAt": "2026-09-07T21:00:00.000Z"
+  },
+  {
+    "playerA": "alice",
+    "playerB": "carol",
+    "scoreA": 1,
+    "playedAt": "2026-09-08T04:00:00.000Z"
+  },
+  {
+    "playerA": "frank",
+    "playerB": "carol",
+    "scoreA": 0,
+    "playedAt": "2026-09-08T11:00:00.000Z"
+  },
+  {
+    "playerA": "carol",
+    "playerB": "dave",
+    "scoreA": 1,
+    "playedAt": "2026-09-08T18:00:00.000Z"
+  },
+  {
+    "playerA": "alice",
+    "playerB": "eve",
+    "scoreA": 1,
+    "playedAt": "2026-09-09T01:00:00.000Z"
+  },
+  {
+    "playerA": "eve",
+    "playerB": "bob",
+    "scoreA": 0,
+    "playedAt": "2026-09-09T08:00:00.000Z"
+  },
+  {
+    "playerA": "dave",
+    "playerB": "eve",
+    "scoreA": 0,
+    "playedAt": "2026-09-09T15:00:00.000Z"
+  },
+  {
+    "playerA": "carol",
+    "playerB": "bob",
+    "scoreA": 0.5,
+    "playedAt": "2026-09-09T22:00:00.000Z"
+  },
+  {
+    "playerA": "bob",
+    "playerB": "dave",
+    "scoreA": 1,
+    "playedAt": "2026-09-10T05:00:00.000Z"
+  },
+  {
+    "playerA": "frank",
+    "playerB": "eve",
+    "scoreA": 0,
+    "playedAt": "2026-09-10T12:00:00.000Z"
+  },
+  {
+    "playerA": "alice",
+    "playerB": "frank",
+    "scoreA": 1,
+    "playedAt": "2026-09-10T19:00:00.000Z"
+  },
+  {
+    "playerA": "dave",
+    "playerB": "alice",
+    "scoreA": 0.5,
+    "playedAt": "2026-09-11T02:00:00.000Z"
+  },
+  {
+    "playerA": "eve",
+    "playerB": "carol",
+    "scoreA": 0,
+    "playedAt": "2026-09-11T09:00:00.000Z"
+  },
+  {
+    "playerA": "dave",
+    "playerB": "frank",
+    "scoreA": 1,
+    "playedAt": "2026-09-11T16:00:00.000Z"
+  },
+  {
+    "playerA": "alice",
+    "playerB": "carol",
+    "scoreA": 0.5,
+    "playedAt": "2026-09-11T23:00:00.000Z"
+  },
+  {
+    "playerA": "frank",
+    "playerB": "carol",
+    "scoreA": 0,
+    "playedAt": "2026-09-12T06:00:00.000Z"
+  },
+  {
+    "playerA": "dave",
+    "playerB": "alice",
+    "scoreA": 0.5,
+    "playedAt": "2026-09-12T13:00:00.000Z"
+  },
+  {
+    "playerA": "dave",
+    "playerB": "carol",
+    "scoreA": 0,
+    "playedAt": "2026-09-12T20:00:00.000Z"
+  },
+  {
+    "playerA": "alice",
+    "playerB": "frank",
+    "scoreA": 1,
+    "playedAt": "2026-09-13T03:00:00.000Z"
+  }
+]

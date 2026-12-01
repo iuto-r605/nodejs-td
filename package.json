@@ -1,0 +1,40 @@
+{
+  "name": "nodejs-td",
+  "version": "1.0.0",
+  "private": true,
+  "description": "R6.05 — Développement avancé NodeJS : travaux dirigés",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "pnpm@11.6.0",
+  "scripts": {
+    "dev": "node --watch src/server.ts",
+    "start": "node src/server.ts",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "verify": "node scripts/verify.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "replay": "node src/cli/elo-replay.ts",
+    "generate:csv": "node scripts/generate-matches-csv.ts",
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.4.3",
+    "@fastify/rate-limit": "^11.3.0",
+    "@fastify/websocket": "^11.3.8",
+    "@sinclair/typebox": "^0.34.52",
+    "fastify": "^5.12.8"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/node": "^24.19.4",
+    "@types/ws": "^8.18.2",
+    "eslint": "^9.39.5",
+    "globals": "^17.15.0",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.74.0",
+    "vitepress": "^1.6.4"
+  }
+}

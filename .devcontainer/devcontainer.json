@@ -1,0 +1,11 @@
+{
+  "name": "R6.05 NodeJS — TD",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:24",
+  "postCreateCommand": "corepack enable && pnpm install",
+  "forwardPorts": [3000, 5173],
+  "customizations": {
+    "vscode": {
+      "extensions": ["dbaeumer.vscode-eslint", "ms-vscode.vscode-typescript-next"]
+    }
+  }
+}

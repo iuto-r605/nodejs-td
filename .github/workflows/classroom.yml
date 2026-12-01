@@ -1,0 +1,44 @@
+name: NodeJS TD - Autograding
+on: [push, workflow_dispatch]
+permissions:
+  checks: write
+  actions: read
+  contents: read
+jobs:
+  run-autograding-tests:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-classroom[bot]'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - id: td1
+        uses: classroom-resources/autograding-command-grader@v1
+        with: { test-name: TD1, command: pnpm verify --only td1, timeout: 5, max-score: 10 }
+      - id: td2
+        uses: classroom-resources/autograding-command-grader@v1
+        with: { test-name: TD2, command: pnpm verify --only td2, timeout: 5, max-score: 10 }
+      - id: td3
+        uses: classroom-resources/autograding-command-grader@v1
+        with: { test-name: TD3, command: pnpm verify --only td3, timeout: 5, max-score: 10 }
+      - id: td4
+        uses: classroom-resources/autograding-command-grader@v1
+        with: { test-name: TD4, command: pnpm verify --only td4, timeout: 5, max-score: 10 }
+      - id: td5
+        uses: classroom-resources/autograding-command-grader@v1
+        with: { test-name: TD5, command: pnpm verify --only td5, timeout: 5, max-score: 10 }
+      - id: td6
+        uses: classroom-resources/autograding-command-grader@v1
+        with: { test-name: TD6, command: pnpm verify --only td6, timeout: 5, max-score: 10 }
+      - uses: classroom-resources/autograding-grading-reporter@v1
+        env:
+          TD1_RESULTS: ${{ steps.td1.outputs.result }}
+          TD2_RESULTS: ${{ steps.td2.outputs.result }}
+          TD3_RESULTS: ${{ steps.td3.outputs.result }}
+          TD4_RESULTS: ${{ steps.td4.outputs.result }}
+          TD5_RESULTS: ${{ steps.td5.outputs.result }}
+          TD6_RESULTS: ${{ steps.td6.outputs.result }}
+        with:
+          runners: td1,td2,td3,td4,td5,td6

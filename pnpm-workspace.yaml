@@ -1,0 +1,6 @@
+# esbuild (dépendance de VitePress) n'a pas besoin de son script postinstall.
+allowBuilds:
+  esbuild: false
+minimumReleaseAgeExclude:
+  - '@fastify/websocket@11.3.8'
+  - globals@17.15.0

@@ -1,0 +1,9 @@
+node_modules/
+data/*.db
+data/*.db-*
+data/matches.csv
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+.env
+*.log
+coverage/

@@ -1,0 +1,3 @@
+-- TD3 — Schéma initial.
+-- TODO(TD3): créer les tables players(id, name UNIQUE, elo, created_at)
+-- et matches(id, player_a_id, player_b_id, score_a, played_at, elo_before_a, elo_before_b, elo_after_a, elo_after_b).

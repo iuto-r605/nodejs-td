@@ -1,0 +1,16 @@
+# NodeJS TD - Verify
+verify:
+  image: node:24
+  stage: test
+  cache:
+    key:
+      files: [pnpm-lock.yaml]
+    paths: [.pnpm-store]
+  before_script:
+    - corepack enable
+    - pnpm config set store-dir .pnpm-store
+    - pnpm install --frozen-lockfile
+  script:
+    - pnpm typecheck
+    - pnpm lint
+    - pnpm verify

@@ -1,0 +1,2 @@
+-- TD6 — Mot de passe des joueurs.
+-- TODO(TD6): ajouter la colonne password_hash (TEXT, peut être NULL) à la table players.
