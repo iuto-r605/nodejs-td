@@ -3,6 +3,18 @@
 Dépôt de travail des 6 TD. Un seul projet TypeScript, que vous complétez de TD en TD :
 chaque TD produit une brique réutilisée telle quelle dans le projet **Arena** (TP).
 
+## Récupérer votre dépôt (au début du TD1)
+
+1. En haut de cette page GitHub : **Use this template → Create a new repository**.
+2. Propriétaire : **votre compte** ; nom : `r605-td` ; visibilité : **Private**.
+3. Dans votre nouveau dépôt : **Settings → Collaborators → Add people**, ajoutez le compte GitHub
+   de l'enseignant (indiqué sur CELENE).
+4. Remplissez le **formulaire d'inscription sur CELENE** (nom, prénom, compte GitHub, URL du dépôt).
+5. Clonez **votre** dépôt, puis `pnpm install` et `pnpm verify td1`.
+
+Chaque push lance `pnpm verify` dans l'onglet **Actions** de votre dépôt : c'est ce que l'enseignant
+consulte pour suivre votre avancement. Ne désactivez pas les Actions et ne modifiez pas `verify/`.
+
 ## Énoncés
 
 Les énoncés sont dans [`docs/`](docs/) (site VitePress). Pour les lire dans le navigateur :
@@ -45,7 +57,7 @@ Les vérifications sont des tests « boîte noire » : elles n'imposent que ce q
 (noms de fichiers, exports, routes, formats). Ne modifiez pas `verify/` ni `scripts/verify.ts`.
 
 La même vérification tourne en CI à chaque push (`.github/workflows/verify.yml`, `.gitlab-ci.yml`).
-Sur GitHub Classroom, `.github/workflows/classroom.yml` attribue 10 points par TD (`pnpm verify --only tdN`).
+L'enseignant relève le résultat du dernier passage sur votre branche principale.
 
 ## Organisation du code
 

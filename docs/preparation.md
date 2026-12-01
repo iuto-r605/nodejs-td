@@ -31,7 +31,13 @@ Si `corepack` n'est pas disponible : `npm install -g pnpm`.
 
 ## 3. Récupérer le dépôt
 
-Votre dépôt personnel est créé par GitHub Classroom (lien donné sur CELENE). Clonez-le puis :
+1. Sur la page GitHub du dépôt du cours (lien sur CELENE) : **Use this template → Create a new repository**,
+   propriétaire **votre compte**, nom `r605-td`, visibilité **Private**.
+2. Dans votre dépôt : **Settings → Collaborators → Add people**, ajoutez le compte GitHub de l'enseignant
+   (indiqué sur CELENE).
+3. Remplissez le **formulaire d'inscription sur CELENE** (nom, prénom, compte GitHub, URL du dépôt).
+
+Clonez ensuite **votre** dépôt, puis :
 
 ```bash
 pnpm install
