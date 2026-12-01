@@ -16,22 +16,22 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - id: td1
         uses: classroom-resources/autograding-command-grader@v1
-        with: { test-name: TD1, command: pnpm verify --only td1, timeout: 5, max-score: 10 }
+        with: { test-name: TD1, command: node scripts/verify.ts --only td1, timeout: 5, max-score: 10 }
       - id: td2
         uses: classroom-resources/autograding-command-grader@v1
-        with: { test-name: TD2, command: pnpm verify --only td2, timeout: 5, max-score: 10 }
+        with: { test-name: TD2, command: node scripts/verify.ts --only td2, timeout: 5, max-score: 10 }
       - id: td3
         uses: classroom-resources/autograding-command-grader@v1
-        with: { test-name: TD3, command: pnpm verify --only td3, timeout: 5, max-score: 10 }
+        with: { test-name: TD3, command: node scripts/verify.ts --only td3, timeout: 5, max-score: 10 }
       - id: td4
         uses: classroom-resources/autograding-command-grader@v1
-        with: { test-name: TD4, command: pnpm verify --only td4, timeout: 5, max-score: 10 }
+        with: { test-name: TD4, command: node scripts/verify.ts --only td4, timeout: 5, max-score: 10 }
       - id: td5
         uses: classroom-resources/autograding-command-grader@v1
-        with: { test-name: TD5, command: pnpm verify --only td5, timeout: 5, max-score: 10 }
+        with: { test-name: TD5, command: node scripts/verify.ts --only td5, timeout: 5, max-score: 10 }
       - id: td6
         uses: classroom-resources/autograding-command-grader@v1
-        with: { test-name: TD6, command: pnpm verify --only td6, timeout: 5, max-score: 10 }
+        with: { test-name: TD6, command: node scripts/verify.ts --only td6, timeout: 5, max-score: 10 }
       - uses: classroom-resources/autograding-grading-reporter@v1
         env:
           TD1_RESULTS: ${{ steps.td1.outputs.result }}
