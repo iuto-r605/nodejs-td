@@ -48,7 +48,7 @@ CREATE TABLE IF NOT EXISTS schema_migrations (version TEXT PRIMARY KEY, applied_
 ### À vous
 
 - `openDatabase(path: string): DatabaseSync` ouvre la base (`':memory:'` ou un fichier ; créez le dossier
-  parent au besoin) et exécute `PRAGMA foreign_keys = ON` (désactivé par défaut dans SQLite !).
+  parent au besoin) et exécute `PRAGMA foreign_keys = ON` (désactivé par défaut dans SQLite ; `node:sqlite` l'active déjà, mais on l'écrit pour que ce soit explicite).
 - `migrate(db): string[]` :
   - crée `schema_migrations(version TEXT PRIMARY KEY, applied_at TEXT)` si besoin ;
   - lit le dossier `migrations/` (la constante `MIGRATIONS_DIR` est fournie), garde les fichiers `NNN_nom.sql`, les **trie** ;
