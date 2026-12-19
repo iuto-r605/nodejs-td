@@ -24,7 +24,7 @@ const server = createServer((req, res) => {
 server.listen(3000);
 ```
 
-Tout est à la main : router selon `req.method` et `req.url`, sérialiser le JSON, choisir le code de statut,
+Tout se fait à la main : router selon `req.method` et `req.url`, sérialiser le JSON, choisir le code de statut,
 lire et parser le corps de la requête (un *stream* !)…
 
 ### À vous
@@ -142,7 +142,7 @@ Un seul endroit s'en charge : `app.setErrorHandler((error, request, reply) => { 
 
 - une erreur métier (`AppError` et ses sous-classes) a déjà `statusCode` et `code` ;
 - une erreur de validation Fastify a une propriété `error.validation` → 400 `VALIDATION` ;
-- le reste → 500 `INTERNAL` (sans divulguer le message interne au client, mais en le loguant).
+- le reste → 500 `INTERNAL` (sans divulguer le message interne au client, mais en le journalisant).
 
 Les routes inconnues passent par `app.setNotFoundHandler(…)` → 404 `NOT_FOUND`.
 

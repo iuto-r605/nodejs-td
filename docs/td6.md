@@ -1,6 +1,6 @@
 # TD6 — Sécurité & mise en prod
 
-**Durée : 1h15** — *les 15 premières minutes : questionnaire* (Q3, individuel et sans aide, sur TD5 + rappels).
+**Durée : 1h30**, dont 15 minutes pour le questionnaire Q3 (10 min, individuel et sans aide, sur le TD5, avec des rappels) et sa correction collective.
 
 ## Objectifs
 
@@ -145,7 +145,7 @@ JWT_SECRET=une-cle-de-dev-de-plus-de-32-caracteres pnpm dev
 
 ### Arrêt propre
 
-`app.close()` doit terminer même quand des clients sont connectés :
+`app.close()` doit se terminer même quand des clients sont connectés :
 
 - WebSocket : les clients sont fermés avec le code **1001** (« going away ») — option `preClose` de `@fastify/websocket` ;
 - SSE : les flux sont terminés — gardez la liste des connexions ouvertes et fermez-les dans un hook **`preClose`**.

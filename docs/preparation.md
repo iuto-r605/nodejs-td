@@ -10,14 +10,14 @@ Vérifiez votre version :
 node --version   # v24.x attendu
 ```
 
-Si besoin, installez Node 24 LTS :
+Si besoin, installez Node 24 (et pas une version plus récente) :
 
-- **Windows** : installeur sur [nodejs.org](https://nodejs.org/), ou `winget install OpenJS.NodeJS.LTS` ;
+- **Windows** : installeur **v24** sur [nodejs.org](https://nodejs.org/fr/download), ou `winget install OpenJS.NodeJS.24` ;
 - **macOS / Linux** : de préférence avec un gestionnaire de versions ([fnm](https://github.com/Schniz/fnm) ou [nvm](https://github.com/nvm-sh/nvm)) : `fnm install 24 && fnm use 24`.
 
 ::: tip Pourquoi Node 24 ?
 Node 24 exécute les fichiers `.ts` directement (*type stripping*) : il efface les annotations de type
-et lance le JavaScript restant. Pas de `tsc` ni de `ts-node` pour exécuter, `tsc` ne sert qu'à **vérifier** les types.
+et lance le JavaScript restant. Ni `tsc` ni `ts-node` ne sont nécessaires pour exécuter le code : `tsc` ne sert qu'à **vérifier** les types.
 :::
 
 ## 2. pnpm

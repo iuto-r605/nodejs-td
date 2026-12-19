@@ -226,11 +226,11 @@ se termine comme la première des deux promesses à se terminer.
 
 ### À vous
 
-- `wait(ms: number, signal?: AbortSignal): Promise<void>` : résout après `ms` ms.
+- `wait(ms: number, signal?: AbortSignal): Promise<void>` : se résout après `ms` millisecondes.
   Si le signal est annulé (avant ou pendant l'attente), la promesse est **rejetée avec `signal.reason`**
   et le timer est **supprimé**.
 - `withTimeout<T>(promise: Promise<T>, ms: number): Promise<T>` : se comporte comme `promise`, mais
-  rejette avec une `TimeoutError` (classe fournie dans le fichier) si elle n'est pas terminée après `ms` ms.
+  est rejetée avec une `TimeoutError` (classe fournie dans le fichier) si elle n'est pas terminée après `ms` ms.
   Le timer doit être supprimé **dans tous les cas** (sinon le processus reste vivant inutilement).
 
 ::: warning Piège : le timer oublié

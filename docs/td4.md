@@ -1,6 +1,6 @@
 # TD4 — Événements, timers & temps réel
 
-**Durée : 1h15** — *les 15 premières minutes : questionnaire* (Q1, individuel et sans aide, sur TD1 → TD3).
+**Durée : 1h30**, dont 15 minutes pour le questionnaire Q1 (10 min, individuel et sans aide, sur les TD1 à TD3) et sa correction collective.
 
 ## Objectifs
 
@@ -38,7 +38,7 @@ c'est presque toujours une fuite, pas une limite à augmenter.
 
 ## 2. Le ready check — `src/realtime/ready-check.ts` (20 min)
 
-Quand Arena trouve un match, chaque joueur doit cliquer « Accepter » dans les 10 secondes.
+Quand Arena trouve un match, chaque joueur doit cliquer sur « Accepter » dans les 10 secondes.
 
 ```ts
 const rc = createReadyCheck(['alice', 'bob'], 10_000);

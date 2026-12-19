@@ -1,6 +1,6 @@
 # TD5 — Streams & workers
 
-**Durée : 1h15** — *les 15 premières minutes : questionnaire* (Q2, individuel et sans aide, sur TD4 + rappels).
+**Durée : 1h30**, dont 15 minutes pour le questionnaire Q2 (10 min, individuel et sans aide, sur le TD4, avec des rappels) et sa correction collective.
 
 ## Objectifs
 
@@ -27,7 +27,7 @@ Le générateur glisse volontairement quelques lignes invalides.
 
 ## 1. Les streams en bref (10 min)
 
-`readFile` charge tout le fichier en mémoire : avec 500 000 lignes (≈ 30 Mo) ça passe encore, avec 5 Go non.
+`readFile` charge tout le fichier en mémoire : avec 500 000 lignes (≈ 30 Mo), cela passe encore ; avec 5 Go, non.
 Un **stream** traite les données morceau par morceau (*chunks* de 64 Ko par défaut).
 
 ```ts

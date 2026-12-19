@@ -87,7 +87,7 @@ Les services et les routes ne changent pas : c'est tout l'intérêt des couches.
 
 ## 4. Enregistrer un match en transaction (20 min)
 
-Enregistrer un match, c'est **quatre écritures** : insérer le match, mettre à jour l'Elo de A, celui de B…
+Enregistrer un match, c'est **trois écritures** : insérer le match, mettre à jour l'Elo de A, puis celui de B.
 Si le serveur plante entre deux, la base devient incohérente (A a gagné des points, B n'en a pas perdu,
 le match n'existe pas). Une **transaction** rend le tout atomique : tout ou rien.
 

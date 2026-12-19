@@ -13,12 +13,12 @@ pour un jeu compétitif fictif : joueurs, matchs, classement Elo, file d'attente
 | [TD1](./td1) | Fondamentaux & async | 1h30 | `computeElo`, utilitaires async, types du domaine |
 | [TD2](./td2) | API HTTP | 1h30 | API `/players` + `/leaderboard` (Fastify, couches) |
 | [TD3](./td3) | Persistance & tests | 1h30 | Repository SQLite, transaction, harnais de tests |
-| [TD4](./td4) | Événements, timers & temps réel | 1h15 | Ready check, salons WebSocket, helper SSE |
-| [TD5](./td5) | Streams & workers | 1h15 | Import/export CSV en stream, calcul dans un worker |
-| [TD6](./td6) | Sécurité & mise en prod | 1h15 | Auth HTTP + WebSocket, configuration, Dockerfile |
+| [TD4](./td4) | Événements, timers & temps réel | 1h30* | Ready check, salons WebSocket, helper SSE |
+| [TD5](./td5) | Streams & workers | 1h30* | Import/export CSV en stream, calcul dans un worker |
+| [TD6](./td6) | Sécurité & mise en prod | 1h30* | Auth HTTP + WebSocket, configuration, Dockerfile |
 
-Les TD4 à TD6 commencent par un **questionnaire individuel de 15 minutes** (sans aide) sur les
-séances précédentes : relisez votre code et celui de votre binôme avant de venir.
+\* Les TD4 à TD6 commencent par un **questionnaire individuel de 10 minutes** (sans aide) sur les
+séances précédentes, suivi de 5 minutes de correction collective : relisez votre code et celui de votre binôme avant de venir.
 
 ## La stack
 
