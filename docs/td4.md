@@ -174,7 +174,7 @@ et `curl -N localhost:3000/events/leaderboard`.
 ## Brique réutilisée dans le TP
 
 Le ready check (cœur du cycle de vie d'un match dans le moteur de matchmaking), le `RoomManager` / la
-gestion des connexions WebSocket, et `openSse` pour le classement live et le tableau de bord de la file (TP3–TP4 d'Arena).
+gestion des connexions WebSocket, et `openSse` pour le classement live et le tableau de bord de la file (TP4 d'Arena).
 
 ## Pour aller plus loin (travail personnel)
 

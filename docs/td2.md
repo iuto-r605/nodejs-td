@@ -184,7 +184,7 @@ pnpm typecheck && pnpm lint
 ## Brique réutilisée dans le TP
 
 Le squelette `buildApp` + plugins de routes + `setErrorHandler`, l'interface `PlayerRepository` et son
-implémentation en mémoire, et les routes `/players` et `/leaderboard` paginées (TP1 d'Arena, conformes à l'OpenAPI fourni).
+implémentation en mémoire, et les routes `/players` et `/leaderboard` paginées (TP2 d'Arena, conformes à l'OpenAPI fourni).
 
 ## Pour aller plus loin (travail personnel)
 

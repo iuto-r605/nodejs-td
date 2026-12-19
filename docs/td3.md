@@ -186,7 +186,7 @@ pnpm test && pnpm typecheck && pnpm lint
 ## Brique réutilisée dans le TP
 
 Le repository SQLite, `openDatabase` / `migrate`, l'enregistrement d'un match **en transaction** (étendu en
-TP au 2v2 et à l'historique d'Elo) et votre harnais de tests (TP2 d'Arena).
+TP au 2v2 et à l'historique d'Elo) et votre harnais de tests (TP3 d'Arena).
 
 ## Pour aller plus loin (travail personnel)
 
